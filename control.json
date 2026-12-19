@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "allowed": ["*"],
+  "message": "",
+  "upload_logs": true
+}
