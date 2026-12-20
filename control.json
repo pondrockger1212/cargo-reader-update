@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "allowed": ["E2A7-664E"],
+  "allowed": ["E2A7-664E" , "7857-2C1A"],
   "message": "",
   "upload_logs": true
 }
